@@ -2,7 +2,6 @@
 
 English documentation. Simplified Chinese version: `README.md`
 
-- 🌐 Live demo: <https://sd6npkalgt0sthatn3doa.apigateway-ap-southeast-1.apigw-byteplus.com/>
 - Current version: `3.0.0`
 - Stack: `FastAPI`, `WebSocket`, multi-agent orchestration, `FFmpeg`
 - BytePlus products: `TOS`, `Seed-Speech`, `DeepSeek-V4.1-Flash`, `Seed-2.1-turbo`, `SeeDream-5.0-flash`, `SeeDance-2.5`
