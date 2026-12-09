@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Verified public BytePlus service hostname; never a provider credential"
+regexTarget = "secret"
+regexes = ['''^ark\.ap-southeast-1\.byteplusapi\.com$''']

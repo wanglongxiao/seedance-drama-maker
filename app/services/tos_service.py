@@ -51,12 +51,12 @@ class TOSService:
         self.private_bucket = self._as_bool(config.get('tos.private_bucket', True))
         self.presigned_url_expires = max(
             60,
-            min(int(config.get('tos.presigned_url_expires', 604800)), 604800),
+            min(int(config.get('tos.presigned_url_expires', 3600)), 86400),
         )
         self.presigned_url_refresh_margin = max(
             0,
             min(
-                int(config.get('tos.presigned_url_refresh_margin', 3600)),
+                int(config.get('tos.presigned_url_refresh_margin', 300)),
                 self.presigned_url_expires - 1,
             ),
         )
